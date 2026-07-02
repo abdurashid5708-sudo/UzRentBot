@@ -1,0 +1,131 @@
+{
+  "start": {
+    "welcome": "Assalomu alaykum! {name}.",
+    "language_selected": "Til tanlandi: O'zbek tili 🇺🇿",
+    "choose_language": "Iltimos, tilni tanlang:"
+  },
+  "main_menu": {
+    "search": "🔍 Qidirish",
+    "favorites": "❤️ Sevimlilar",
+    "profile": "👤 Profil",
+    "notifications": "🔔 Bildirishnomalar",
+    "premium": "⭐ Premium",
+    "feedback": "💬 Fikr bildirish",
+    "admin_panel": "👑 Admin panel",
+    "title": "🏠 *Bosh menyu*"
+  },
+  "search": {
+    "title": "🔍 Qidiruv filtrlari",
+    "active_filters": "{count} ta filtr faol",
+    "no_filters": "Filtrlarni tanlang va qidirishni boshlang",
+    "category_location": "📍 Joylashuv",
+    "category_price": "💰 Narx va o'lcham",
+    "category_details": "🏠 Batafsil",
+    "category_amenities": "🔧 Qulayliklar",
+    "category_tenant": "👤 Ijarachi shartlari",
+    "category_status": "📌 Holat va sana",
+    "reset_all": "🔄 Filtrlarni tozalash",
+    "search_now": "🔍 Qidirish",
+    "city": "🏙 Shahar",
+    "district": "📍 Tuman",
+    "complex": "🏢 Turar-joy majmuasi",
+    "min_price": "💰 Min narx",
+    "max_price": "💰 Max narx",
+    "rooms": "🛏 Xonalar",
+    "min_area": "📐 Min maydon",
+    "max_area": "📐 Max maydon",
+    "floor": "🏢 Qavat",
+    "tenant_type": "👨 Ijarachi turi",
+    "tenant_family": "👨‍👩‍👧‍👦 Oila",
+    "tenant_students": "🎓 Talabalar",
+    "tenant_girls": "👩 Qizlar",
+    "tenant_boys": "👨 Yigitlar",
+    "tenant_anyone": "👥 Har kim",
+    "smoking": "🚬 Chekish",
+    "pets": "🐶 Hayvonlar",
+    "elevator": "🛗 Lift",
+    "air_conditioner": "❄ Konditsioner",
+    "parking": "🅿 To'xtash joyi",
+    "wifi": "🛜 WiFi",
+    "furnished": "🛋 Mebel",
+    "premium": "⭐ Premium",
+    "verified": "🟢 Tasdiqlangan",
+    "sort": "📅 Saralash",
+    "back": "🔙 Orqaga",
+    "any": "Har qanday"
+  },
+  "results": {
+    "no_results": "Hech qanday kvartira topilmadi. Filtrlarni o'zgartirib qayta urinib ko'ring.",
+    "position": "📋 {position}/{total}",
+    "next": "▶️ Keyingi",
+    "previous": "◀️ Oldingi",
+    "contact": "👤 Bog'lanish",
+    "save": "💾 Saqlash",
+    "saved": "✅ Saqlangan",
+    "share": "📤 Ulashish",
+    "location": "📍 Xaritada ko'rish",
+    "report": "🚩 Shikoyat qilish",
+    "back_to_filters": "🔙 Filtrlarga qaytish",
+    "close": "❌ Yopish"
+  },
+  "favorites": {
+    "empty": "Sevimlilar ro'yxati bo'sh",
+    "title": "❤️ Sevimli kvartiralar",
+    "removed": "Sevimlilardan olib tashlandi",
+    "added": "Sevimlilarga qo'shildi"
+  },
+  "profile": {
+    "title": "👤 Mening profilim",
+    "language": "Tilni o'zgartirish",
+    "history": "Qidiruv tarixi",
+    "notifications": "Bildirishnomalar"
+  },
+  "notifications": {
+    "empty": "📭 Sizda bildirishnomalar yo'q.",
+    "title": "🔔 Bildirishnomalar ({count} ta o'qilmagan)",
+    "mark_all_read": "✅ Hammasini o'qilgan deb belgilash"
+  },
+  "feedback": {
+    "prompt": "💬 Fikringizni yozib qoldiring:",
+    "empty": "💬 Hali hech qanday fikr yo'q.",
+    "admin_title": "💬 Fikrlar"
+  },
+  "premium": {
+    "empty": "⭐ Hozircha premium kvartiralar mavjud emas."
+  },
+  "admin": {
+    "welcome": "👑 Admin panelga xush kelibsiz!",
+    "menu": "👑 *Admin panel*",
+    "add_apartment": "➕ Kvartira qo'shish",
+    "edit_apartment": "✏️ Tahrirlash",
+    "delete_apartment": "❌ O'chirish",
+    "upload_photos": "📸 Rasm yuklash",
+    "change_status": "🔄 Holatni o'zgartirish",
+    "search_listings": "🔍 Qidirish",
+    "statistics": "📊 Statistika",
+    "export": "📤 Ma'lumotlarni eksport qilish",
+    "import": "📥 Ma'lumotlarni import qilish",
+    "broadcast": "📢 Xabar yuborish",
+    "languages": "🌐 Tillar",
+    "users": "👥 Foydalanuvchilar",
+    "promotions": "⭐ Reklamalar",
+    "pinned": "📌 Biriktirilgan",
+    "analytics": "📈 Analitika",
+    "feedback": "💬 Fikrlar",
+    "reports": "📋 Shikoyatlar",
+    "logs": "📋 Admin loglari",
+    "backup": "💾 Zaxira nusxa",
+    "restore": "🔄 Tiklash"
+  },
+  "common": {
+    "yes": "Ha",
+    "no": "Yo'q",
+    "save": "💾 Saqlash",
+    "cancel": "❌ Bekor qilish",
+    "confirm": "✅ Tasdiqlash",
+    "back": "🔙 Orqaga",
+    "error": "Xatolik yuz berdi. Iltimos qayta urinib ko'ring.",
+    "loading": "⏳ Yuklanmoqda...",
+    "access_denied": "🚫 Faqat adminlar uchun"
+  }
+}

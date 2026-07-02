@@ -1,0 +1,131 @@
+{
+  "start": {
+    "welcome": "Hello, {name}!",
+    "language_selected": "Language selected: English 🇬🇧",
+    "choose_language": "Please choose your language:"
+  },
+  "main_menu": {
+    "search": "🔍 Search",
+    "favorites": "❤️ Favorites",
+    "profile": "👤 Profile",
+    "notifications": "🔔 Notifications",
+    "premium": "⭐ Premium",
+    "feedback": "💬 Feedback",
+    "admin_panel": "👑 Admin Panel",
+    "title": "🏠 *Main Menu*"
+  },
+  "search": {
+    "title": "🔍 Search Filters",
+    "active_filters": "{count} filters active",
+    "no_filters": "Configure filters and start searching",
+    "category_location": "📍 Location",
+    "category_price": "💰 Price & Size",
+    "category_details": "🏠 Details",
+    "category_amenities": "🔧 Amenities",
+    "category_tenant": "👤 Tenant Rules",
+    "category_status": "📌 Status & Date",
+    "reset_all": "🔄 Reset All",
+    "search_now": "🔍 Search",
+    "city": "🏙 City",
+    "district": "📍 District",
+    "complex": "🏢 Complex",
+    "min_price": "💰 Min Price",
+    "max_price": "💰 Max Price",
+    "rooms": "🛏 Rooms",
+    "min_area": "📐 Min Area",
+    "max_area": "📐 Max Area",
+    "floor": "🏢 Floor",
+    "tenant_type": "👨 Tenant Type",
+    "tenant_family": "👨‍👩‍👧‍👦 Family",
+    "tenant_students": "🎓 Students",
+    "tenant_girls": "👩 Girls",
+    "tenant_boys": "👨 Boys",
+    "tenant_anyone": "👥 Anyone",
+    "smoking": "🚬 Smoking",
+    "pets": "🐶 Pets",
+    "elevator": "🛗 Elevator",
+    "air_conditioner": "❄ A/C",
+    "parking": "🅿 Parking",
+    "wifi": "🛜 WiFi",
+    "furnished": "🛋 Furnished",
+    "premium": "⭐ Premium",
+    "verified": "🟢 Verified",
+    "sort": "📅 Sort",
+    "back": "🔙 Back",
+    "any": "Any"
+  },
+  "results": {
+    "no_results": "No apartments found. Try changing filters.",
+    "position": "📋 {position}/{total}",
+    "next": "▶️ Next",
+    "previous": "◀️ Previous",
+    "contact": "👤 Contact",
+    "save": "💾 Save",
+    "saved": "✅ Saved",
+    "share": "📤 Share",
+    "location": "📍 Map",
+    "report": "🚩 Report",
+    "back_to_filters": "🔙 Back to Filters",
+    "close": "❌ Close"
+  },
+  "favorites": {
+    "empty": "Favorites list is empty",
+    "title": "❤️ Favorite Apartments",
+    "removed": "Removed from favorites",
+    "added": "Added to favorites"
+  },
+  "profile": {
+    "title": "👤 My Profile",
+    "language": "Change Language",
+    "history": "Search History",
+    "notifications": "Notifications"
+  },
+  "notifications": {
+    "empty": "📭 You have no notifications.",
+    "title": "🔔 Notifications ({count} unread)",
+    "mark_all_read": "✅ Mark all as read"
+  },
+  "feedback": {
+    "prompt": "💬 Write your feedback:",
+    "empty": "💬 No feedback yet.",
+    "admin_title": "💬 Feedback"
+  },
+  "premium": {
+    "empty": "⭐ No premium apartments yet."
+  },
+  "admin": {
+    "welcome": "👑 Welcome to Admin Panel!",
+    "menu": "👑 *Admin Panel*",
+    "add_apartment": "➕ Add Apartment",
+    "edit_apartment": "✏️ Edit",
+    "delete_apartment": "❌ Delete",
+    "upload_photos": "📸 Upload Photos",
+    "change_status": "🔄 Change Status",
+    "search_listings": "🔍 Search",
+    "statistics": "📊 Statistics",
+    "export": "📤 Export Data",
+    "import": "📥 Import Data",
+    "broadcast": "📢 Broadcast",
+    "languages": "🌐 Languages",
+    "users": "👥 Users",
+    "promotions": "⭐ Promotions",
+    "pinned": "📌 Pinned",
+    "analytics": "📈 Analytics",
+    "feedback": "💬 Feedback",
+    "reports": "📋 Reports",
+    "logs": "📋 Admin Logs",
+    "backup": "💾 Backup",
+    "restore": "🔄 Restore"
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "save": "💾 Save",
+    "cancel": "❌ Cancel",
+    "confirm": "✅ Confirm",
+    "back": "🔙 Back",
+    "error": "An error occurred. Please try again.",
+    "loading": "⏳ Loading...",
+    "access_denied": "🚫 Admins only"
+  }
+}

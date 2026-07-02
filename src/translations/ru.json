@@ -1,0 +1,131 @@
+{
+  "start": {
+    "welcome": "Здравствуйте, {name}!",
+    "language_selected": "Язык выбран: Русский 🇷🇺",
+    "choose_language": "Пожалуйста, выберите язык:"
+  },
+  "main_menu": {
+    "search": "🔍 Поиск",
+    "favorites": "❤️ Избранное",
+    "profile": "👤 Профиль",
+    "notifications": "🔔 Уведомления",
+    "premium": "⭐ Премиум",
+    "feedback": "💬 Обратная связь",
+    "admin_panel": "👑 Админ панель",
+    "title": "🏠 *Главное меню*"
+  },
+  "search": {
+    "title": "🔍 Фильтры поиска",
+    "active_filters": "Активно фильтров: {count}",
+    "no_filters": "Выберите фильтры и начните поиск",
+    "category_location": "📍 Местоположение",
+    "category_price": "💰 Цена и размер",
+    "category_details": "🏠 Детали",
+    "category_amenities": "🔧 Удобства",
+    "category_tenant": "👤 Условия аренды",
+    "category_status": "📌 Статус и дата",
+    "reset_all": "🔄 Сбросить фильтры",
+    "search_now": "🔍 Поиск",
+    "city": "🏙 Город",
+    "district": "📍 Район",
+    "complex": "🏢 Жилой комплекс",
+    "min_price": "💰 Мин. цена",
+    "max_price": "💰 Макс. цена",
+    "rooms": "🛏 Комнаты",
+    "min_area": "📐 Мин. площадь",
+    "max_area": "📐 Макс. площадь",
+    "floor": "🏢 Этаж",
+    "tenant_type": "👨 Тип арендатора",
+    "tenant_family": "👨‍👩‍👧‍👦 Семья",
+    "tenant_students": "🎓 Студенты",
+    "tenant_girls": "👩 Девушки",
+    "tenant_boys": "👨 Парни",
+    "tenant_anyone": "👥 Любой",
+    "smoking": "🚬 Курение",
+    "pets": "🐶 Животные",
+    "elevator": "🛗 Лифт",
+    "air_conditioner": "❄ Кондиционер",
+    "parking": "🅿 Парковка",
+    "wifi": "🛜 WiFi",
+    "furnished": "🛋 Мебель",
+    "premium": "⭐ Премиум",
+    "verified": "🟢 Проверено",
+    "sort": "📅 Сортировка",
+    "back": "🔙 Назад",
+    "any": "Любой"
+  },
+  "results": {
+    "no_results": "Квартиры не найдены. Попробуйте изменить фильтры.",
+    "position": "📋 {position}/{total}",
+    "next": "▶️ Следующая",
+    "previous": "◀️ Предыдущая",
+    "contact": "👤 Связаться",
+    "save": "💾 Сохранить",
+    "saved": "✅ Сохранено",
+    "share": "📤 Поделиться",
+    "location": "📍 На карте",
+    "report": "🚩 Пожаловаться",
+    "back_to_filters": "🔙 К фильтрам",
+    "close": "❌ Закрыть"
+  },
+  "favorites": {
+    "empty": "Список избранного пуст",
+    "title": "❤️ Избранные квартиры",
+    "removed": "Удалено из избранного",
+    "added": "Добавлено в избранное"
+  },
+  "profile": {
+    "title": "👤 Мой профиль",
+    "language": "Изменить язык",
+    "history": "История поиска",
+    "notifications": "Уведомления"
+  },
+  "notifications": {
+    "empty": "📭 У вас нет уведомлений.",
+    "title": "🔔 Уведомления ({count} непрочитанных)",
+    "mark_all_read": "✅ Отметить все прочитанным"
+  },
+  "feedback": {
+    "prompt": "💬 Напишите ваш отзыв:",
+    "empty": "💬 Отзывов пока нет.",
+    "admin_title": "💬 Отзывы"
+  },
+  "premium": {
+    "empty": "⭐ Премиум квартиры пока не добавлены."
+  },
+  "admin": {
+    "welcome": "👑 Добро пожаловать в админ панель!",
+    "menu": "👑 *Админ панель*",
+    "add_apartment": "➕ Добавить квартиру",
+    "edit_apartment": "✏️ Редактировать",
+    "delete_apartment": "❌ Удалить",
+    "upload_photos": "📸 Загрузить фото",
+    "change_status": "🔄 Изменить статус",
+    "search_listings": "🔍 Поиск",
+    "statistics": "📊 Статистика",
+    "export": "📤 Экспорт данных",
+    "import": "📥 Импорт данных",
+    "broadcast": "📢 Рассылка",
+    "languages": "🌐 Языки",
+    "users": "👥 Пользователи",
+    "promotions": "⭐ Продвижение",
+    "pinned": "📌 Закрепленные",
+    "analytics": "📈 Аналитика",
+    "feedback": "💬 Отзывы",
+    "reports": "📋 Жалобы",
+    "logs": "📋 Логи админа",
+    "backup": "💾 Резервное копирование",
+    "restore": "🔄 Восстановление"
+  },
+  "common": {
+    "yes": "Да",
+    "no": "Нет",
+    "save": "💾 Сохранить",
+    "cancel": "❌ Отмена",
+    "confirm": "✅ Подтвердить",
+    "back": "🔙 Назад",
+    "error": "Произошла ошибка. Пожалуйста, попробуйте снова.",
+    "loading": "⏳ Загрузка...",
+    "access_denied": "🚫 Только для администраторов"
+  }
+}
